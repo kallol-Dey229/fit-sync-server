@@ -332,7 +332,7 @@ client.connect(()=>{
         app.post('/api/comments',verifyToken, async (req, res) => {
 
             const commentData = req.body;
-//
+
             const author = await usersCollection.findOne({ _id: new ObjectId(commentData.userId) });
             if (author?.status === "BLOCKED") {
                 return res.status(403).send({ message: "Your account is blocked from posting." });
