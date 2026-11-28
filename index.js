@@ -419,7 +419,7 @@ client.connect(()=>{
 
 
 
-//
+
         app.delete('/api/favorites',verifyToken, async (req, res) => {
 
             const { userId, classId } = req.body;
